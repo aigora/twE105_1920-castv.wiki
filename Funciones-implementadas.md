@@ -1,6 +1,8 @@
 # Funciones implementadas
   
-  1. `void EscribeNombre()`:Con esta función representamos el título.![](https://github.com/aigora/punto_inicio/blob/master/images/EscribeNombre.jpg)
+  1. `void EscribeNombre()`:Con esta función representamos el título.
+![](https://github.com/aigora/twE105_1920-castv/tree/master/images/EscribeNombre.jpg)
+
 
   2. `int abreSerie()`:Función que guarda la serie y la muestra por pantalla.
 
