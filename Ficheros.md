@@ -17,7 +17,7 @@
 
   Martes Neox
 
-  ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/ejemplosTDT/Martes.neos.png
+  ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/ejemplosTDT/Martes.neos.png)
 
 
  
