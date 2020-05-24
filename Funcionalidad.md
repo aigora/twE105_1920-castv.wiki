@@ -4,12 +4,12 @@ Las funcionalidades del programa residen básicamente en el ámbito del manejo d
 El usuario que maneje nuestro programa dispondrá de distintas funcionalidades como registrarse o iniciar sesión en caso de tener una cuenta.
 Las funcionalidades son:
 
-   Menu de inicio:
+  ** Menu de inicio:**
 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/Menu.Inicio.png)
 
 
-   Registro o inicio de sesión.
+   **Registro o inicio de sesión.**
 
       - Registro:
 
