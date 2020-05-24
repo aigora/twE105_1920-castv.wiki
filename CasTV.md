@@ -36,7 +36,7 @@ Se muestra la programación de los programas en el día actual, leído por el or
 Se presenta el programa que se esté emitiendo en directo por cada canal, además del programa que le sigue.
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/programacion.directo.png)
 
-###Catálogo
+### Catálogo
 
 Podemos acceder al **contenido gratuito** o podemos **comprar películas**
 
@@ -53,3 +53,28 @@ Se muestran todas las películas gratuitas disponibles. Podremos _buscar alguna 
 
 Escogimos la serie Juego de Tronos como ejemplo. Podremos elegir entre las 8 temporadas, mostrando los capítulos de caa una con una pequeña sinopsis.
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/serie.png)
+
+#### Compra de películas
+
+Si te acabas de crear una cuenta necesitarás antes **registrar tu cuenta bancaria** para poder realizar compras.
+
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/Cuenta.de.banco.png)
+
+Una vez creada la cuenta, y habiendo depositado una cantidad de dinero, podremos acceder a la compra. 
+Se mostrarán las películas disponibles, indicando el precio de cada película dependiendo de las temáticas. Podremos realizar la compra directamente, o saber más detalles de alguna en concreto.
+
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/peliculas.pago.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
