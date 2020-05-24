@@ -34,6 +34,20 @@ Películas pago:
 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Peliculas/Peliculas.pago.png)
 
+También hemos realizado ficheros para el registro e inicio de sesión, a la vez que para la cuenta bancaria de cada usuario, y otro fichero para guardar el saldo de cada usuario:
+
+Registro:
+
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Registro/Registro.cuenta.png)
+
+Cuenta bancaria:
+
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Registro/Registro.banco.png)
+
+Saldo:
+
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Registro/Saldo.png)
+
 
  
 
