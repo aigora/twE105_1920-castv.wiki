@@ -5,7 +5,8 @@ El usuario que maneje nuestro programa dispondrá de distintas funcionalidades c
 Las funcionalidades son:
   - Registro o inicio de sesión.
   - Acceso a la guía televisiva.
-  - Acceso al catálogo de películas.
-  - Acceso a recomendaciones a gusto del usuario.
+  - Acceso al catálogo de películas así como la ampliación de este mediante la adquisición de nuevas películas.
+  - Control de una cuenta bancaria para realización de compras.
+  - Un proceso de filtrado a gusto del consumidor (sobre guía televisiva y el catálogo de películas).
  
    
