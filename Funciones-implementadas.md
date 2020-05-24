@@ -36,7 +36,9 @@ Esto es así para reducir el numero de codigo necesario para poder manejar toda 
 
   5. `void ProgramacionCompleta()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/ProgramacionCompleta.jpg)
-Función que llama a la función anterior y mete los datos de un día completo.
+
+Llama a la función anterior reiteradamente para almecenar todos los programas de un mismo dia. Como en el caso anterior empleamos la concatenación para formar la ruta. Estos ficheros se extraen de la carpeta programacion.
+
 
   6. `void programaciondia()`: Utilizada para rellenar las variables de los canales de un día específico elegido por el usuario.
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/programaciondia.jpg)
