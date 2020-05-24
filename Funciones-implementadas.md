@@ -82,9 +82,10 @@ Como su nombre indica, se usa para copiar un fichero en otro. Es usado para dete
 
 Emplea la concatenación para crear el nombre de las rutas del saldo de cada usuario. De esta manera podemos acceder al saldo propiamente dicho y modificarlo una vez comprada la pelicula. Esta función unicamente se manifestará si previamente se han cumplido unas condiciones en main, es por eso que dentro de la funcion CompraPelicula no hay requisitos respecto al saldo y al precio.
 
-  13. `void ProgramacionActual()`: Función que nos muestra la programación actual en todas los canales.
+  13. `void ProgramacionActual()`: 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/ProgramacionActual.jpg)
 
+Función que nos muestra la programación actual en todas los canales.
 La principal diferencia entre esta función y las descritas anteriormente para mostrar la programación de los diferentes días es que en está función se incluyen como argumentos la hora y minutos del sistema.
 
 Mediante condiciones formadas con srtcmp (la hora es de tipo char) las cuales son disjuntas para que solo se muestre por pantalla un único resultado y termine el bucle.
