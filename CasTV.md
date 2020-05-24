@@ -69,6 +69,17 @@ Se mostrarán las películas disponibles, indicando el precio de cada película 
 
 ## Recomendación
 
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/recomendacion.png)
+
+Se podrán realizar distintos filtros entre las películas para mostrar únicamente las que cumplan dichas características.
+Los filtros serán:
+
+#### Por temática
+
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/.png)
+#### Por duración
+
+#### Ambas
 
 
 
