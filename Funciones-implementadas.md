@@ -52,6 +52,7 @@ Función utilizada para mostrar por pantalla la programacion completa (TDT) de u
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/abrepeliculas.jpg)
 
  Función creada para mostrar en pantalla las películas del fichero que se introduzca como argumento (Ruta del fichero). Dentro del fichero se realiza la lectura y adjudicación de los datos del fichero al mismo tiempo que se muestra por pantalla los títulos de las películas numeradas ascendentemente.
+
 Para aumentar la versatilidad de la función hemos introducido una condición en caso de que el fichero esté vacio. Esta condición solo es usada para saber si un usuario ha comprado alguna película con anterioridad y no afecta en caso de que el fichero tenga contenido.
 
   8. `void detallespeliculas()`: 
@@ -68,6 +69,7 @@ Calcula y devuelve el precio de las películas en función de cada temática usa
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/retrocederprograma.jpg)
 
 Pregunta al usuario si quiere seguir usando el programa. El argumento de esta función se utiliza para la condición del bucle global que engloba todas las funcionalidades del programa. 
+
 Para terminar el programa se debe introducir por teclado "salir", de cualquier otra forma se vuelve al menú principal.
 
   11. `void CopiarFichero()`: 
@@ -84,6 +86,7 @@ Emplea la concatenación para crear el nombre de las rutas del saldo de cada usu
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/ProgramacionActual.jpg)
 
 La principal diferencia entre esta función y las descritas anteriormente para mostrar la programación de los diferentes días es que en está función se incluyen como argumentos la hora y minutos del sistema.
+
 Mediante condiciones formadas con srtcmp (la hora es de tipo char) las cuales son disjuntas para que solo se muestre por pantalla un único resultado y termine el bucle.
 
   14. `void MuestraTematicas()`: 
@@ -95,7 +98,10 @@ Muestra el formato correcto para que el usuario escriba las tematicas. Hemos imp
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/SelectorTematica.jpg)
 
  Realiza un filtrado por temáticas usando memoria dinámica. El bucle se repite hasta que el usuario haya introducido todas las temáticas deseadas. 
-Presenta varias condiciones para el correcto desarrollo de la función. Estas condiciones imposibilitan la repetición de tematicas y la introducción de temáticas inexistentes. 
+
+Presenta varias condiciones para el correcto desarrollo de la función. Estas condiciones imposibilitan la repetición de tematicas y la introducción de temáticas inexistentes.
+ 
 Los datos son escritos en un nuevo fichero (tematicas.txt) donde se almacenan temporalmente las peliculas de dichas temáticas.
+
 Por otro lado la función devuelve un entero que se utiliza para asignar una determinada memoria a un puntero de tipo pelicula que es donde se van a guardar estas películas filtradas.
 
