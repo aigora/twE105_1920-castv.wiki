@@ -1,41 +1,48 @@
 # Estos son ficheros utilizados
 
-- Tenemos ficheros para la programacion del TDT:
+## Ficheros para la programación del TDT:
 
 Se emplea una estructura canal, con título, hora a la que empieza cada programa y hora a la que acaba.
 
-
   Estos son algunos ejemplos:
 
-   Lunes canal 1
+- Lunes canal 1
+
   ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/ejemplosTDT/lunes.canal1.png)
 
+- Martes Mega
 
-   Martes Mega
   ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/ejemplosTDT/Martes.mega.png)
 
+- Martes Neox
 
-  Martes Neox
   ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/ejemplosTDT/Martes.neox.png)
 
-También tenemos ficheros para la serie que hemos realizado: Juego de tronos, os ponemos el ejemplo de la primera temporada:
+
+## Fichero de la serie: Juego de Tronos
+
+  Sigue una estructura serie, indicando el capítulo, el título y una sinopsis del episodio.
+  Este es un ejemplo de la primera temporada.
 
  ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Juego.de.tronos/temporada1.png)
 
-También tenemos ficheros para las peliculas añadidas en nuestro programa, y las peliculas de pago:
+## Ficheros de películas
 
-películas:
+Se han creado ficheros para la introducción de películas, en una estructura del mismo nombre, con título, duración, temática a la que pertenecen y el año en el que fueron estrenadas. Hay dos tipos de películas:
+
+### Películas gratis:
 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Peliculas/Peliculas.png)
 
-
-Películas pago:
+### Películas de pago:
 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Peliculas/Peliculas.pago.png)
 
-También hemos realizado ficheros para el registro e inicio de sesión, a la vez que para la cuenta bancaria de cada usuario, y otro fichero para guardar el saldo de cada usuario:
+## Ficheros de registro e inicio de sesión. Cuentas bancarias
 
-Registro:
+### Registro:
+
+
 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Registro/Registro.cuenta.png)
 
