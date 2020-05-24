@@ -15,7 +15,7 @@ Las funcionalidades son:
 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/Registro.png)
 
-    - una vez registrados pasamos al inicio de sesión
+    - Una vez registrados pasamos al inicio de sesión
 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/inicio.de.sesion.png)
 
@@ -32,7 +32,7 @@ Las funcionalidades son:
 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/Catalogo.peliculasyseries.png)
 
-     - así como la opción de ampliar el catalogo pero para ello necesitaremos una cuenta bancaria:
+     - Así como la opción de ampliar el catalogo pero para ello necesitaremos una cuenta bancaria:
 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/Cuenta.de.banco.png)
 
