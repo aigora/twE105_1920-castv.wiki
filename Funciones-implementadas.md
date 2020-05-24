@@ -39,9 +39,15 @@ Esto es así para reducir el numero de codigo necesario para poder manejar toda 
 
 Llama a la función anterior reiteradamente para almecenar todos los programas de un mismo dia. Como en el caso anterior empleamos la concatenación para formar la ruta. Estos ficheros se extraen de la carpeta programacion.
 
+**Observación:** Con las referencias a meteprograma adjudicamos a un vector de numeros enteros el numero de programas que lee del fichero.
 
-  6. `void programaciondia()`: Utilizada para rellenar las variables de los canales de un día específico elegido por el usuario.
+Estos datos son usados posteriormente en varios bucles.
+
+
+  6. `void programaciondia()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/programaciondia.jpg)
+
+Función utilizada para mostrar por pantalla la programacion completa (TDT) de un día escogido por el usuario. Al estar lso datos guardados en las varibales gracias a las funciones anteriores unicamente realizmos un barrido por todo el vector con un bucle for que tiene como limitador el número de programas de cada canal.
 
   7. `int abrepeliculas()`: Función creada para mostrar en pantalla las películas disponibles
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/abrepeliculas.jpg)
