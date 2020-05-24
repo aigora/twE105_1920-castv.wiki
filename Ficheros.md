@@ -42,11 +42,11 @@ Registro:
 
 Cuenta bancaria:
 
-![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Registro/Registro.banco.png)
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Registro/registro.banco.png)
 
 Saldo:
 
-![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Registro/Saldo.png)
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Registro/saldo.png)
 
 
  
