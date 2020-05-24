@@ -19,9 +19,20 @@
 
   ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/ejemplosTDT/Martes.neox.png)
 
-También tenemos ficheros para la serie que hemos realizado: Juego de tronos, os ponemos el ejemplo de la primera temporada
+También tenemos ficheros para la serie que hemos realizado: Juego de tronos, os ponemos el ejemplo de la primera temporada:
 
  ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Juego.de.tronos/temporada1.png)
+
+También tenemos ficheros para las peliculas añadidas en nuestro programa, y las peliculas de pago:
+
+películas:
+
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Peliculas/Peliculas.png)
+
+
+Películas pago:
+
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Peliculas/Peliculas.pago.png)
 
 
  
