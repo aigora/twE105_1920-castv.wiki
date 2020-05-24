@@ -16,11 +16,22 @@ La función en primera instancia verifica si el nombre introducido por consola c
 
 En esta se pide inicialmente la contraseña y en caso de ser olvidada (un máximo de tres oportunidades para ser introducida correctamente) se puede recuperar introduciendo datos personales como el DNI, pedido en el proceso de registro.
 
-  4. `int meteprograma()`:Función que pasa datos de ficheros a variables de tipo estructura dia.
+
+  4. `int meteprograma()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/MetePrograma.jpg)
 
-  5. `void ProgramacionCompleta()`:Función que llama a la función anterior y mete los datos de un día completo.
+Función que pasa datos de ficheros a variables de tipo estructura dia.
+
+Como argumentos reseñables de esta función encontramos un vector de estructura tipo dia (variables destinatarias de los datos almacenados en los ficheros) y dos const char que utilizamos para crear el nombre de la ruta del fichero mediante concatenaciones.
+
+Esto es así para reducir el numero de codigo necesario para poder manejar toda la información pues el punto fuerte de nuestro codigo es el manejo de una gran cantidad de información.
+
+**Observación a tener en cuenta:** En el código de CasTv se aprecia el uso de una funcion denomida meteprograma2. El origen de esta funcion se establece en las discrepancias que tuvimos en cuanto al formato de los ficheros (añadir o no una descripción de los programas). Finalmente optamos por desarrollar una nueva función a modificar todos los ficheros pues era mas laborioso.
+
+
+  5. `void ProgramacionCompleta()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/ProgramacionCompleta.jpg)
+Función que llama a la función anterior y mete los datos de un día completo.
 
   6. `void programaciondia()`: Utilizada para rellenar las variables de los canales de un día específico elegido por el usuario.
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/programaciondia.jpg)
