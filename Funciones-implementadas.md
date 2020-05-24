@@ -31,7 +31,7 @@ Como argumentos reseñables de esta función encontramos un vector de estructura
 
 Esto es así para reducir el numero de codigo necesario para poder manejar toda la información pues el punto fuerte de nuestro codigo es el manejo de una gran cantidad de información.
 
-**Observación a tener en cuenta:** En el código de CasTv se aprecia el uso de una funcion denomida meteprograma2. El origen de esta funcion se establece en las discrepancias que tuvimos en cuanto al formato de los ficheros (añadir o no una descripción de los programas). Finalmente optamos por desarrollar una nueva función a modificar todos los ficheros pues era mas laborioso.
+**Observación:** En el código de CasTv se aprecia el uso de una funcion denomida meteprograma2. El origen de esta funcion se establece en las discrepancias que tuvimos en cuanto al formato de los ficheros (añadir o no una descripción de los programas). Finalmente optamos por desarrollar una nueva función a modificar todos los ficheros pues era mas laborioso.
 
 
   5. `void ProgramacionCompleta()`:
@@ -40,7 +40,6 @@ Esto es así para reducir el numero de codigo necesario para poder manejar toda 
 Llama a la función anterior reiteradamente para almecenar todos los programas de un mismo dia. Como en el caso anterior empleamos la concatenación para formar la ruta. Estos ficheros se extraen de la carpeta programacion.
 
 **Observación:** Con las referencias a meteprograma adjudicamos a un vector de numeros enteros el numero de programas que lee del fichero.
-
 Estos datos son usados posteriormente en varios bucles.
 
 
@@ -49,23 +48,37 @@ Estos datos son usados posteriormente en varios bucles.
 
 Función utilizada para mostrar por pantalla la programacion completa (TDT) de un día escogido por el usuario. Al estar lso datos guardados en las varibales gracias a las funciones anteriores unicamente realizmos un barrido por todo el vector con un bucle for que tiene como limitador el número de programas de cada canal.
 
-  7. `int abrepeliculas()`: Función creada para mostrar en pantalla las películas disponibles
+  7. `int abrepeliculas()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/abrepeliculas.jpg)
 
-  8. `void detallespeliculas()`: Muestra los detalles de cada película, como títulos, duración o año de las mismas.
+ Función creada para mostrar en pantalla las películas del fichero que se introduzca como argumento (Ruta del fichero). Dentro del fichero se realiza la lectura y adjudicación de los datos del fichero al mismo tiempo que se muestra por pantalla los títulos de las películas numeradas ascendentemente.
+Para aumentar la versatilidad de la función hemos introducido una condición en caso de que el fichero esté vacio. Esta condición solo es usada para saber si un usuario ha comprado alguna película con anterioridad y no afecta en caso de que el fichero tenga contenido.
+
+  8. `void detallespeliculas()`: 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/detallespeliculas.jpg)
 
-  9. `int calculaprecio()`: Calcula el precio de las películas de pago en función de cada temática.
+Complementa la función anterior pues introduciendo el número de una película se obtienen los datos que no mostraba la anterior función. Estos son el título, la duración, la temática y el precio de la película (esto depende de su temática). 
+
+  9. `int calculaprecio()`: 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/calculaprecio.jpg)
 
-  10. `void retrocederprograma()`:Pregunta al usuario si quiere seguir usando el programa.
+Calcula el precio de las películas en función de cada temática usando condicionales if y switch.
+
+  10. `void retrocederprograma()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/retrocederprograma.jpg)
 
-  11. `void CopiarFichero()`: Como su nombre indica, se usa para copiar un fichero en otro.
+Pregunta al usuario si quiere seguir usando el programa. El argumento de esta función se utiliza para la condición del bucle global que engloba todas las funcionalidades del programa. 
+Para terminar el programa se debe introducir por teclado "salir", de cualquier otra forma se vuelve al menú principal.
+
+  11. `void CopiarFichero()`: 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/copiarfichero.jpg)
 
-  12. `int CompraPelicula()`: Función para la compra de películas y guardarlas en su nuevo fichero.
+Como su nombre indica, se usa para copiar un fichero en otro. Es usado para determinar las peliculas individuales de cada usuario.
+
+  12. `int CompraPelicula()`: 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/CompraPelicula.jpg)
+
+Función para la compra de películas y guardarlas en su nuevo fichero.
 
   13. `void ProgramacionActual()`: Función que nos muestra la programación actual en todas los canales.
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/ProgramacionActual.jpg)
