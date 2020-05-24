@@ -7,8 +7,14 @@
   2. `int abreSerie()`:Función que guarda la serie y la muestra por pantalla.
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/abreSeries.jpg)
 
-  3. `int ingreso()`:Función que devuelve un valor que se utiliza en main para comprobar si el usuario esta registrado.
+  3. `int ingreso()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/ingreso.jpg)
+
+La funcion ingreso está estructurada de tal manera que devuelve un valor entero que se utiliza en la función main para comprobar si una persona está registrada y en caso de ser así le permita acceder al programa completo.
+
+La función en primera instancia verifica si el nombre introducido por consola coincide con alguno de los de las personas previamente registradas y a continuación si se encuentra coincidencia el usuario pasa a interactuar con una verificación de datos.
+
+En esta se pide inicialmente la contraseña y en caso de ser olvidada (un máximo de tres oportunidades para ser introducida correctamente) se puede recuperar introduciendo datos personales como el DNI, pedido en el proceso de registro.
 
   4. `int meteprograma()`:Función que pasa datos de ficheros a variables de tipo estructura dia.
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/MetePrograma.jpg)
