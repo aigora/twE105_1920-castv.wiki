@@ -2,7 +2,7 @@
 
 En este programa, hemos querido replicar lo que seria un asistente televisivo,en el cual tenemos distintos servicios que varían si dispones de una cuenta en nuestro programa.
 
-## Inicio del programa
+### Inicio del programa
 
 - Conforme se inicia el programa tendrás que **registrarte**, en el caso de que no estés registrado.
 
@@ -35,3 +35,21 @@ Se muestra la programación de los programas en el día actual, leído por el or
 
 Se presenta el programa que se esté emitiendo en directo por cada canal, además del programa que le sigue.
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/programacion.directo.png)
+
+###Catálogo
+
+Podemos acceder al **contenido gratuito** o podemos **comprar películas**
+
+#### Contenido gratuito
+
+Este apartado se divide en:
+
+##### Películas
+
+Se muestran todas las películas gratuitas disponibles. Podremos _buscar alguna de ellas por el título_, o también _saber más detalles_ sobre éstas.
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/peliculas.gratis.png)
+
+##### Serie
+
+Escogimos la serie Juego de Tronos como ejemplo. Podremos elegir entre las 8 temporadas, mostrando los capítulos de caa una con una pequeña sinopsis.
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/serie.png)
