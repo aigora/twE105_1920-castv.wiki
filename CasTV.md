@@ -76,12 +76,17 @@ Los filtros serán:
 
 #### Por temática
 
-![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/.png)
+Seleccionamos una o más temáticas disponibles, y se mostrarán las películas pertenecientes a ese género.
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/recomendacion.tematica.png)
+
 #### Por duración
+
+Indicamos dos intervalos de tiempo entre los que queremos que se encuentren las películas.
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/recomendacion.duracion.png)
 
 #### Ambas
 
-
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/recomendacion.tematica.duracion.png)
 
 
 
