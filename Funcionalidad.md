@@ -6,7 +6,7 @@ Las funcionalidades son:
 
   - Menu de inicio:
 
-     ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/Menu.inicio.png)
+     ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/Menu.Inicio.png)
   - Registro o inicio de sesión.
       Registro:
 
@@ -18,13 +18,17 @@ Las funcionalidades son:
   - Acceso a la guía televisiva.
 
      ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/guia.televisiva.png)
+     
+     Como vemos en esta guía tendremos las opciones de ver la programación de toda la semana, la del día actual, así como la de la hora actual
+
+
   - Acceso al catálogo de películas así como la ampliación de este mediante la adquisición de nuevas películas.
 
      Tendremos la opción de ver las películas y series disponibles:
 
     ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/Catalogo.peliculasyseries.png)
 
-     asi como la opción de ampliart el catalogo pero para ello necesitaremos una cuenta bancaria:
+     así como la opción de ampliar el catalogo pero para ello necesitaremos una cuenta bancaria:
 
     ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/Cuenta.de.banco.png)
 
