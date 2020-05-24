@@ -1,11 +1,16 @@
 # Funciones implementadas
   
-  1. `void EscribeNombre()`:Con esta función representamos el título.
+  1. `void EscribeNombre()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/EscribeNombre.jpg)
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/EscribeNombre1.jpg)
 
-  2. `int abreSerie()`:Función que guarda la serie y la muestra por pantalla.
+Con esta función representamos el título.
+
+
+  2. `int abreSerie()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/abreSeries.jpg)
+
+Función que guarda la serie y la muestra por pantalla.
 
   3. `int ingreso()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/ingreso.jpg)
