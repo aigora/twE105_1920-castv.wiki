@@ -42,15 +42,19 @@ Se han creado ficheros para la introducción de películas, en una estructura de
 
 ### Registro:
 
-
+Sigue una estructura que guarda el nombre del usuario, su contraseña y numero de DNI.
 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Registro/Registro.cuenta.png)
 
-Cuenta bancaria:
+### Cuenta bancaria:
+
+Guarda el nombre del usuario y su número de cuenta bancaria, además de su contraseña para realizar comprobaciones.
 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Registro/registro.banco.png)
 
-Saldo:
+### Saldo:
+
+Guarda la cantidad monetaria poseída por cada usuario, que podrá ser empleada en la compra de películas y también ser recargada.
 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/Registro/saldo.png)
 
