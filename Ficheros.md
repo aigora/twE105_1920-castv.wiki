@@ -2,21 +2,20 @@
 
 - Tenemos ficheros para la programacion del TDT:
 
-  pongo algunos ejemplos:
+Se emplea una estructura canal, con título, hora a la que empieza cada programa y hora a la que acaba.
+
+
+  Estos son algunos ejemplos:
 
    Lunes canal 1
-
-
   ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/ejemplosTDT/lunes.canal1.png)
 
 
    Martes Mega
-
   ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/ejemplosTDT/Martes.mega.png)
 
 
   Martes Neox
-
   ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/ejemplosTDT/Martes.neox.png)
 
 También tenemos ficheros para la serie que hemos realizado: Juego de tronos, os ponemos el ejemplo de la primera temporada:
