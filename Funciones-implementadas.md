@@ -62,7 +62,7 @@ Complementa la función anterior pues introduciendo el número de una película 
   9. `int calculaprecio()`: 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/calculaprecio.jpg)
 
-Calcula el precio de las películas en función de cada temática usando condicionales if y switch.
+Calcula y devuelve el precio de las películas en función de cada temática usando condicionales if y switch.
 
   10. `void retrocederprograma()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/retrocederprograma.jpg)
@@ -78,14 +78,24 @@ Como su nombre indica, se usa para copiar un fichero en otro. Es usado para dete
   12. `int CompraPelicula()`: 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/CompraPelicula.jpg)
 
-Función para la compra de películas y guardarlas en su nuevo fichero.
+Emplea la concatenación para crear el nombre de las rutas del saldo de cada usuario. De esta manera podemos acceder al saldo propiamente dicho y modificarlo una vez comprada la pelicula. Esta función unicamente se manifestará si previamente se han cumplido unas condiciones en main, es por eso que dentro de la funcion CompraPelicula no hay requisitos respecto al saldo y al precio.
 
   13. `void ProgramacionActual()`: Función que nos muestra la programación actual en todas los canales.
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/ProgramacionActual.jpg)
 
-  14. `void MuestraTematicas()`: Muestra el formato correcto para que el usuario escriba las tematicas
+La principal diferencia entre esta función y las descritas anteriormente para mostrar la programación de los diferentes días es que en está función se incluyen como argumentos la hora y minutos del sistema.
+Mediante condiciones formadas con srtcmp (la hora es de tipo char) las cuales son disjuntas para que solo se muestre por pantalla un único resultado y termine el bucle.
+
+  14. `void MuestraTematicas()`: 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/MuestraTeatica.jpg)
 
-  16. `int SelectorTematica()`: Realiza un filtrado por temáticas.
+Muestra el formato correcto para que el usuario escriba las tematicas. Hemos implementado esta función pues la usamos varias veces (don't repeat your self).
+
+  16. `int SelectorTematica()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/SelectorTematica.jpg)
+
+ Realiza un filtrado por temáticas usando memoria dinámica. El bucle se repite hasta que el usuario haya introducido todas las temáticas deseadas. 
+Presenta varias condiciones para el correcto desarrollo de la función. Estas condiciones imposibilitan la repetición de tematicas y la introducción de temáticas inexistentes. 
+Los datos son escritos en un nuevo fichero (tematicas.txt) donde se almacenan temporalmente las peliculas de dichas temáticas.
+Por otro lado la función devuelve un entero que se utiliza para asignar una determinada memoria a un puntero de tipo pelicula que es donde se van a guardar estas películas filtradas.
 
