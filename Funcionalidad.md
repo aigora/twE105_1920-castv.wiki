@@ -7,6 +7,7 @@ Las funcionalidades son:
    **Menu de inicio**:
 
      ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/funcionalidades/Menu.Inicio.png)
+
   - Registro o inicio de sesión.
 
       - Registro:
