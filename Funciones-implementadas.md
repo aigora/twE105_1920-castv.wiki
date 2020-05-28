@@ -46,7 +46,7 @@ Estos datos son usados posteriormente en varios bucles.
   6. `void programaciondia()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/programaciondia.jpg)
 
-Función utilizada para mostrar por pantalla la programación completa (TDT) de un día escogido por el usuario. Al estar lso datos guardados en las variables gracias a las funciones anteriores únicamente realizamos un barrido por todo el vector con un bucle for que tiene como limitador el número de programas de cada canal.
+Función utilizada para mostrar por pantalla la programación completa (TDT) de un día escogido por el usuario. Al estar los datos guardados en las variables gracias a las funciones anteriores únicamente realizamos un barrido por todo el vector con un bucle for que tiene como limitador el número de programas de cada canal.
 
   7. `int abrepeliculas()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/abrepeliculas.jpg)
@@ -108,6 +108,9 @@ Por otro lado la función devuelve un entero que se utiliza para asignar una det
 
 16. `void FiltradoDuracion()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/filtrado_duracion.JPG)
+
+Como argumentos de esta función caben destacar las cadenas referentes al intervalo de tiempo introducido por el usuario. Consiste en una sucesión de condiciones adjuntas con la comparacion de la duración de las películas y el intervalo introducido (strcmp, pues son cadenas de caracteres).
+Si se cumple la condición muestra por pantalla la película y le adjunta una posición en un listado. Estas películas también se podía guardar en un vector con memoria dinámica pero tuvimos problemas de ejecución.
 
 17. `void borrar()`:
 
