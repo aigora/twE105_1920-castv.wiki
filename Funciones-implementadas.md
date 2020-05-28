@@ -1,4 +1,6 @@
 # Funciones implementadas
+
+A continuación se muestran todas las funciones desarrolladas para la ejecución del programa junto a una breve descripción de cada una. Estas funciones se han guardado en una librería propia denominada "lib.h" por lo que las llamadas a estas funciones en la función main pueden ser llevadas a cabo sin una previa definición de estas en el programa donde se ejecuta main.
   
   1. `void EscribeNombre()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/EscribeNombre.jpg)
