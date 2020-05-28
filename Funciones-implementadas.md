@@ -95,7 +95,7 @@ Mediante condiciones formadas con srtcmp (la hora es de tipo char) las cuales so
 
 Muestra el formato correcto para que el usuario escriba las temáticas. Hemos implementado esta función pues la usamos varias veces (don't repeat your self).
 
-  16. `int SelectorTematica()`:
+  15. `int SelectorTematica()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/selector_tematica.JPG)
 
  Realiza un filtrado por temáticas usando memoria dinámica. El bucle se repite hasta que el usuario haya introducido todas las temáticas deseadas. 
@@ -106,10 +106,10 @@ Los datos son escritos en un nuevo fichero (tematicas.txt) donde se almacenan te
 
 Por otro lado la función devuelve un entero que se utiliza para asignar una determinada memoria a un puntero de tipo película que es donde se van a guardar estas películas filtradas.
 
-17. `void FiltradoDuracion()`:
+18. `void FiltradoDuracion()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/filtrado_duracion.JPG)
 
-18. `void borrar()`:
-![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/Borrar.JPG)
+17. `void borrar()`:
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/borrar.JPG)
 
 Esta función se utiliza para limpiar la consola cada vez que se vuelve a menú.
