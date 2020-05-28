@@ -112,5 +112,4 @@ Por otro lado la función devuelve un entero que se utiliza para asignar una det
 17. `void borrar()`:
 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/borrar.JPG)
-
 Esta función se utiliza para limpiar la consola cada vez que se vuelve a menú.
