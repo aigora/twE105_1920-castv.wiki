@@ -6,7 +6,7 @@ Ante el desconocimiento o imposibilidad a la hora de incorporar contenido multim
 
 Hemos intentado abordar todos los aspectos referentes al manejo de información que puede ofrecer un asistente, diferenciando entre la programación en directo o el contenido grabado. No obstante no todas las funcionalidades están disponibles en caso de no disponer de una cuenta con nosotros.
 
-El cómo desbloquearlas y utilizarlas está explicado en el apartado de funcionalidades, siendo lo que se encuentra a continuación una mera presentación de estas funcionalidades.
+El cómo desbloquearlas y utilizarlas está explicado a continuación e independientemente de este tutorial se encuentra una enumeración de estas en el apartado de funcionalidades.
 
 
 ### Inicio del programa
