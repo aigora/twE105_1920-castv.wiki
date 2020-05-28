@@ -2,7 +2,12 @@
 
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/logo.png)
 
-En este programa, hemos querido replicar lo que seria un asistente televisivo,en el cual tenemos distintos servicios que varían si dispones de una cuenta en nuestro programa.
+Ante el desconocimiento o imposibilidad a la hora de incorporar contenido multimedia tales como videos o audios, hemos decido por lo menos replicar el funcionamiento de un asistente televisivo únicamente a modo de guía sin ofrecer posibilidad de mostrar el contenido. 
+
+Hemos intentado abordar todos los aspectos referentes al manejo de información que puede ofrecer un asistente, diferenciando entre la programación en directo o el contenido grabado. No obstante no todas las funcionalidades están disponibles en caso de no disponer de una cuenta con nosotros.
+
+El cómo desbloquearlas y utilizarlas está explicado en el apartado de funcionalidades, siendo lo que se encuentra a continuación una mera presentación de estas funcionalidades.
+
 
 ### Inicio del programa
 
