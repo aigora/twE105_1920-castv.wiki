@@ -106,7 +106,7 @@ Los datos son escritos en un nuevo fichero (tematicas.txt) donde se almacenan te
 
 Por otro lado la función devuelve un entero que se utiliza para asignar una determinada memoria a un puntero de tipo película que es donde se van a guardar estas películas filtradas.
 
-18. `void FiltradoDuracion()`:
+16. `void FiltradoDuracion()`:
 ![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/filtrado_duracion.JPG)
 
 17. `void borrar()`:
