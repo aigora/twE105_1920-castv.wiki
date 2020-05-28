@@ -96,7 +96,7 @@ Mediante condiciones formadas con srtcmp (la hora es de tipo char) las cuales so
 Muestra el formato correcto para que el usuario escriba las tematicas. Hemos implementado esta función pues la usamos varias veces (don't repeat your self).
 
   16. `int SelectorTematica()`:
-![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/SelectorTematica.jpg)
+![](https://github.com/aigora/twE105_1920-castv/blob/master/images/imagenesfunciones/selector_tematica.JPG)
 
  Realiza un filtrado por temáticas usando memoria dinámica. El bucle se repite hasta que el usuario haya introducido todas las temáticas deseadas. 
 
